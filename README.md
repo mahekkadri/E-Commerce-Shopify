@@ -51,8 +51,6 @@ This project demonstrates practical knowledge of full-stack web development, com
 
 ## 🖥️ Website Screenshots
 
-## 🖥️ Website Screenshots
-
 ### 🏠 1. Home Page
 
 The homepage provides an attractive introduction to the online store.
