@@ -81,7 +81,7 @@ Explore different products and shopping categories.
 
 Browse different product collections.
 
-![Collection](E-Commerce-Shopify_NodeJS/Frontend/screenshots/collection.png)
+![Collection](E-Commerce-Shopify_NodeJS/Frontend/screenshots/colllection.png)
 
 ---
 
