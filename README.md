@@ -51,38 +51,53 @@ This project demonstrates practical knowledge of full-stack web development, com
 
 ## 🖥️ Website Screenshots
 
+## 🖥️ Website Screenshots
+
 ### 🏠 1. Home Page
 
 The homepage provides an attractive introduction to the online store.
 
-![Home Page](Frontend/public/screenshots/home.png)
-
-### 🛍️ 2. Product Collection
-
-Displays product collections and shopping categories.
-
-![Product Collection](Frontend/public/screenshots/products.png)
-
-### 📦 3. Product Details
-
-Product-related information and details.
-
-![Product Details](Frontend/public/screenshots/product-details.png)
-
-### 🎁 4. Categories & Collections
-
-![Categories](Frontend/public/screenshots/categories.png)
-
-### 🛒 5. Shopping Cart
-
-![Shopping Cart](Frontend/public/screenshots/cart.png)
-
-### ⚙️ 6. Admin Section
-
-![Admin Dashboard](Frontend/public/screenshots/admin.png)
+![Home Page](E-Commerce-Shopify_NodeJS/Frontend/screenshots/home.png)
 
 ---
 
+### ℹ️ 2. About Us Page
+
+Learn more about the store and its information.
+
+![About Us](E-Commerce-Shopify_NodeJS/Frontend/screenshots/aboutus.png)
+
+---
+
+### 🛍️ 3. Catalog Page
+
+Explore different products and shopping categories.
+
+![Catalog](E-Commerce-Shopify_NodeJS/Frontend/screenshots/catalog.png)
+
+---
+
+### 🛒 4. Collection Page
+
+Browse different product collections.
+
+![Collection](E-Commerce-Shopify_NodeJS/Frontend/screenshots/collection.png)
+
+---
+
+### 🏷️ 5. Sale Page
+
+Explore products available in the sale section.
+
+![Sale](E-Commerce-Shopify_NodeJS/Frontend/screenshots/sale.png)
+
+---
+
+### 👤 6. Account Page
+
+User account interface and related sections.
+
+![Account](E-Commerce-Shopify_NodeJS/Frontend/screenshots/account.png)
 ## 🛠️ Technologies & Tools
 
 ### Frontend Technologies
